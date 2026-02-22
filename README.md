@@ -236,3 +236,7 @@ mycelium/
 ```
 
 Built with TypeScript, ts-morph, simple-git, and D3.js. Monorepo managed with npm workspaces.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
