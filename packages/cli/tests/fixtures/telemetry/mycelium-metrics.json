@@ -1,0 +1,16 @@
+{
+  "period": "30d",
+  "collectedAt": "2026-02-27T00:00:00Z",
+  "source": "test-telemetry",
+  "functions": {
+    "hot.ts:hotEndpoint": { "calls": 50000, "p99Ms": 45 },
+    "cold.ts:helper": { "calls": 50000 },
+    "cold.ts:neverCalled": { "calls": 0 },
+    "dead.ts:legacyFunction": { "calls": 0 }
+  },
+  "modules": {
+    "hot.ts": { "requests": 50000 },
+    "cold.ts": { "requests": 50000 },
+    "dead.ts": { "requests": 0 }
+  }
+}
